@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title data-i18n="pageApply">Apply</title>
+  <link rel="stylesheet" href="style.css?v=3">
+  <script src="app.js?v=3" defer></script>
+</head>
+<body>
+<main class="wrap">
+  <h2 data-i18n="applyTitle">Let’s get you started</h2>
+  <p class="lead" data-i18n="applyLead">Tell me a bit about you. WhatsApp will open with your details ready for you to review and send.</p>
+  <form class="panel" id="form">
+    <div class="f"><label class="l" for="name" data-i18n="fieldName">Full name</label><input id="name" name="name" required autocomplete="name" placeholder="Ahmed Mohamed" data-i18n-placeholder="placeholderName"></div>
+    <div class="row">
+      <div class="f"><label class="l" for="age" data-i18n="fieldAge">Age</label><input id="age" name="age" type="number" min="16" max="60" required placeholder="22" data-i18n-placeholder="placeholderAge"></div>
+      <div class="f"><label class="l" for="phone" data-i18n="fieldPhone">Phone number</label><input id="phone" name="phone" type="tel" dir="ltr" required autocomplete="tel" placeholder="01xxxxxxxxx" data-i18n-placeholder="placeholderPhone"></div>
+    </div>
+    <div class="f">
+      <label class="l" for="english" data-i18n="fieldEnglish">English level</label>
+      <select id="english" name="english" required>
+        <option value="" data-i18n="chooseLevel">Choose your level</option>
+        <option value="a2" data-i18n="levelA2">A2, basic</option>
+        <option value="b1" data-i18n="levelB1">B1, intermediate</option>
+        <option value="b2" data-i18n="levelB2">B2, upper-intermediate</option>
+        <option value="c1" data-i18n="levelC1">C1, advanced</option>
+        <option value="unknown" data-i18n="levelUnknown">I don’t know</option>
+      </select>
+      <p class="hint"><span data-i18n="notSure">Not sure?</span> <a href="english-level.html" data-i18n="detectLevel">Detect your level first</a>.</p>
+    </div>
+    <fieldset>
+      <legend data-i18n="nationality">Nationality</legend>
+      <div class="seg">
+        <label><input type="radio" name="nationality" value="Egyptian" required><span data-i18n="egyptian">Egyptian</span></label>
+        <label><input type="radio" name="nationality" value="Foreign"><span data-i18n="foreign">Other nationality</span></label>
+      </div>
+    </fieldset>
+    <fieldset>
+      <legend data-i18n="appliedBefore">Have you applied to Concentrix before?</legend>
+      <div class="seg">
+        <label><input type="radio" name="applied" value="Yes" required><span data-i18n="yes">Yes</span></label>
+        <label><input type="radio" name="applied" value="No"><span data-i18n="no">No</span></label>
+      </div>
+    </fieldset>
+    <label class="check"><input type="checkbox" required><span data-i18n="agreeShare">I agree to share these details so Eng Khaled can contact me.</span></label>
+    <button class="btn wa block" type="submit" data-i18n="sendWhatsApp">Continue to WhatsApp</button>
+  </form>
+</main>
+</body>
+</html>
