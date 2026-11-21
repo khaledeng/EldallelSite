@@ -4,8 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title data-i18n="pageApply">Apply</title>
-  <link rel="stylesheet" href="style.css?v=3">
-  <script src="app.js?v=3" defer></script>
+  <link rel="stylesheet" href="style.css?v=7">
+  <script src="app.js?v=10" defer></script>
 </head>
 <body>
 <main class="wrap">
@@ -28,6 +28,18 @@
         <option value="unknown" data-i18n="levelUnknown">I don’t know</option>
       </select>
       <p class="hint"><span data-i18n="notSure">Not sure?</span> <a href="english-level.html" data-i18n="detectLevel">Detect your level first</a>.</p>
+    </div>
+    <div class="f">
+      <label class="l" for="militaryStatus" data-i18n="fieldMilitaryStatus">Military status</label>
+      <select id="militaryStatus" name="militaryStatus" required>
+        <option value="" data-i18n="chooseMilitaryStatus">Choose your status</option>
+        <option value="completed" data-i18n="militaryCompleted">Completed military service</option>
+        <option value="exempt" data-i18n="militaryExempt">Exempt</option>
+        <option value="female" data-i18n="militaryFemale">Female</option>
+        <option value="deferred" data-i18n="militaryDeferred">Deferred</option>
+        <option value="unclear" data-i18n="militaryUnclear">Unclear</option>
+        <option value="student" data-i18n="militaryStudent">Student</option>
+      </select>
     </div>
     <fieldset>
       <legend data-i18n="nationality">Nationality</legend>
