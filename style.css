@@ -264,3 +264,32 @@ html[lang="ar"] .speech-image-card,html[lang="ar"] .resource-group{border-radius
 
 @media(max-width:480px){.row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+/* mobile header: brand + Apply + language on row 1, section links on row 2 */
+.header-apply{display:none;align-items:center;min-height:38px;padding:0 16px;border-radius:14px 14px 4px 14px;background:var(--brand);color:var(--on-brand);font:700 .95rem Figtree,system-ui,sans-serif;text-decoration:none}
+html[lang="ar"] .header-apply{border-radius:14px 14px 14px 4px;font-family:"Noto Sans Arabic",Tahoma,system-ui,sans-serif}
+@media(max-width:600px){
+  header .wrap{flex-wrap:wrap;row-gap:8px;column-gap:10px;padding-block:8px}
+  .header-tools{display:contents}
+  .brand{order:1}
+  .header-apply{order:2;display:inline-flex;margin-inline-start:auto}
+  .lang-toggle{order:3}
+  nav{order:4;flex:1 1 100%;gap:2px}
+  nav a[href^="apply.html"],nav a[href^="index.html"]{display:none}
+  nav a{padding:7px 10px;font-size:.85rem}
+}
+
+/* assessment table becomes stacked cards on phones */
+@media(max-width:600px){
+  .exam-table-wrap{overflow:visible;border:0;background:none;border-radius:0}
+  .exam-table{display:block;min-width:0}
+  .exam-table thead{display:none}
+  .exam-table tbody{display:block}
+  .exam-table tbody tr{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin-top:12px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:20px 20px 6px 20px}
+  .exam-table tbody tr:nth-child(even){background:var(--surface)}
+  .exam-table tbody th,.exam-table tbody td{display:block;padding:0;border:0}
+  .exam-table tbody td.exam-number{grid-area:1/1;width:auto;text-align:start}
+  .exam-table tbody th{grid-area:1/2;font-size:1.02rem;text-align:start}
+  .exam-table tbody td{grid-area:2/1/3/3;color:var(--muted)}
+}
+html[lang="ar"] .exam-table tbody tr{border-radius:20px 20px 20px 6px}
