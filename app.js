@@ -59,6 +59,7 @@ let validatePhone = () => {};
 document.body.insertAdjacentHTML("afterbegin",
   `<header><div class="wrap"><a class="brand" href="index.html"><span class="logo">K</span><span data-i18n="brand">Apply Guide</span></a>
   <div class="header-tools"><nav aria-label="Main navigation" data-i18n-aria-label="navLabel">${NAV.map(([href,key]) => `<a href="${href}"${href===here?' aria-current="page"':""} data-i18n="${key}">${TEXT.en[key]}</a>`).join("")}</nav>
+  <a class="header-apply" href="apply.html" data-i18n="navApply">${TEXT.en.navApply}</a>
   <button class="lang-toggle" type="button"><span>AR</span></button></div></div></header>`);
 document.body.insertAdjacentHTML("beforeend",
   `<footer><div class="wrap"><span data-i18n="footer">${TEXT.en.footer}</span></div></footer>`);
@@ -120,8 +121,11 @@ if (form) {
     form.elements.nationality.value === "Egyptian" && !egyptian.test(form.elements.phone.value.replace(/[\s-]/g, ""))
       ? t("phoneError") : "");
   form.addEventListener("input", validatePhone);
+  form.addEventListener("change", validatePhone);
   form.addEventListener("submit", e => {
     e.preventDefault();
+    validatePhone();
+    if (!form.reportValidity()) return;
     const d = Object.fromEntries(new FormData(form));
     const levelLabels = { a2: t("levelA2"), b1: t("levelB1"), b2: t("levelB2"), c1: t("levelC1"), unknown: t("levelUnknown") };
     const militaryStatusLabels = { exempt: t("militaryExempt"), female: t("militaryFemale"), deferred: t("militaryDeferred"), unclear: t("militaryUnclear"), student: t("militaryStudent"), completed: t("militaryCompleted") };
