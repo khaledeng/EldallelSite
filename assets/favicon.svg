@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="Apply Guide">
+  <path fill="#FFD23F" d="M11.3 0h9.4A11.3 11.3 0 0 1 32 11.3v9.4A11.3 11.3 0 0 1 20.7 32h-17A2.8 2.8 0 0 1 0 29.2V11.3A11.3 11.3 0 0 1 11.3 0Z"/>
+  <g transform="translate(2.88 2.88) scale(0.82)" stroke="#10203F" stroke-width="4.1" stroke-linecap="butt" fill="none">
+    <path d="M11 8.4v15.2"/>
+    <path d="M12.2 16.7 20.6 8.9"/>
+    <path d="M12.2 16.7 20.6 23.1"/>
+  </g>
+</svg>
