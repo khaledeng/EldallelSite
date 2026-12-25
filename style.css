@@ -24,6 +24,9 @@ header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 nav{display:flex;gap:4px;max-width:100%;overflow-x:auto}
 nav a{padding:8px 14px;border-radius:999px;font-weight:600;text-decoration:none;white-space:nowrap}
 nav a[aria-current]{background:var(--brand);color:var(--on-brand)}
+nav a.nav-journey{background:var(--sun);color:#10203F;font-weight:800}
+nav a.nav-journey[aria-current]{background:var(--sun);color:#10203F}
+nav a.nav-journey:hover{filter:brightness(.96)}
 .lang-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;min-width:44px;height:38px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--brand);font:700 .82rem Figtree,system-ui,sans-serif;cursor:pointer;transition:background .2s ease,border-color .2s ease,transform .2s ease}
 .lang-toggle:hover{transform:translateY(-1px);border-color:var(--brand);background:var(--bg)}
 footer{padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}

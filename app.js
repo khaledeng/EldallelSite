@@ -6,7 +6,7 @@ const TEXT = {
     brand: "Apply Guide", navLabel: "Main navigation", navHome: "Home", navHelp: "Help", navEnglish: "English level", navApply: "Apply", navAssessmentData: "Assessment Data",
     switchToArabic: "Switch to Arabic", switchToEnglish: "Switch to English", footer: "Made by Eng Khaled. Not affiliated with or endorsed by Concentrix.",
     pageHome: "Concentrix Apply Guide", pageHelp: "Help", pageApply: "Apply", pageInterview: "Customer service interview questions", pageAssessment: "Assessment and preparation tips", pageMaterials: "Assessment practice materials", pageEnglish: "How to improve and check your English level",
-    navJourney: "Journey", pageJourney: "What will happen?", journeyLead: "New here? Explore the journey from your first recording to training.", journeyNewHere: "NEW HERE?",
+    navJourney: "First time applying?", pageJourney: "What will happen?", journeyLead: "New here? Explore the journey from your first recording to training.", journeyNewHere: "NEW HERE?",
     journeyStep1Title: "Apply on this website", journeyStep1Before: "Start by choosing ", journeyApplyLink: "Apply", journeyStep1After: " on this website. Enter your English level, age, and the other requested details, then submit the form. Your application details will be sent to me on WhatsApp.",
     journeyStep2Title: "Send a one-minute introduction", journeyStep2: "Then send me a one-minute recording introducing yourself in English, so I can check whether your level may suit an account.",
     journeyStep3Title: "Complete the company application", journeyStep3: "If your recording is accepted, I’ll send you a link and tell you which account you’re applying for. Fill in your details and submit another recording through the company’s website.",
@@ -37,7 +37,7 @@ const TEXT = {
     brand: "دليل التقديم", navLabel: "القائمة الرئيسية", navHome: "الرئيسية", navHelp: "المساعدة", navEnglish: "مستوى الإنجليزي", navApply: "التقديم", navAssessmentData: "داتا الـ Assessment",
     switchToArabic: "حوّل للعربي", switchToEnglish: "حوّل للإنجليزي", footer: "إعداد Eng Khaled. دليل مستقل ومش تابع لـ Concentrix أو معتمد منها.",
     pageHome: "دليل التقديم في Concentrix", pageHelp: "المساعدة", pageApply: "التقديم", pageInterview: "أسئلة مقابلة خدمة العملاء", pageAssessment: "Assessment ونصايح الاستعداد", pageMaterials: "مواد تدريب الـ Assessment", pageEnglish: "إزاي تطوّر مستواك في الإنجليزي وتعرفه",
-    navJourney: "رحلة التقديم", pageJourney: "إيه اللي هيحصل؟", journeyLead: "أول مرة هنا؟ استكشف رحلة التقديم من أول ريكورد لحد التدريب.", journeyNewHere: "أول مرة هنا؟",
+    navJourney: "أول مرة تقدّم؟", pageJourney: "إيه اللي هيحصل؟", journeyLead: "أول مرة هنا؟ استكشف رحلة التقديم من أول ريكورد لحد التدريب.", journeyNewHere: "أول مرة هنا؟",
     journeyStep1Title: "قدّم من الموقع هنا", journeyStep1Before: "أول حاجة، اختار ", journeyApplyLink: "Apply", journeyStep1After: " من الموقع ده. حدّد مستواك في الإنجليزي وسنك وباقي البيانات المطلوبة، وبعدها دوس تقديم عشان بياناتك تتبعتلي على واتساب.",
     journeyStep2Title: "ابعت ريكورد تعرّف فيه نفسك", journeyStep2: "بعدها ابعتلي ريكورد لمدة دقيقة تعرّف فيه نفسك بالإنجليزي، عشان أشوف مستواك مناسب لأنهي Account.",
     journeyStep3Title: "كمّل التقديم على موقع الشركة", journeyStep3: "لو الريكورد اتقبل، هبعتلك لينك وأقولك هتقدم على أنهي Account. املى بياناتك وابعت ريكورد تاني من موقع الشركة نفسه.",
@@ -80,7 +80,7 @@ let validatePhone = () => {};
 
 document.body.insertAdjacentHTML("afterbegin",
   `<header><div class="wrap"><a class="brand" href="index.html"><span class="logo">K</span><span data-i18n="brand">Apply Guide</span></a>
-  <div class="header-tools"><nav aria-label="Main navigation" data-i18n-aria-label="navLabel">${NAV.map(([href,key]) => `<a href="${href}"${href===here?' aria-current="page"':""} data-i18n="${key}">${TEXT.en[key]}</a>`).join("")}</nav>
+  <div class="header-tools"><nav aria-label="Main navigation" data-i18n-aria-label="navLabel">${NAV.map(([href,key]) => `<a href="${href}"${href===here?' aria-current="page"':""}${key==="navJourney"?' class="nav-journey"':""} data-i18n="${key}">${TEXT.en[key]}</a>`).join("")}</nav>
   <a class="header-apply" href="apply.html" data-i18n="navApply">${TEXT.en.navApply}</a>
   <button class="lang-toggle" type="button"><span>AR</span></button></div></div></header>`);
 document.body.insertAdjacentHTML("beforeend",
