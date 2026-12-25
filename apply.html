@@ -24,8 +24,8 @@
   <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <title data-i18n="pageApply">Apply</title>
-  <link rel="stylesheet" href="style.css?v=10">
-  <script src="app.js?v=14" defer></script>
+  <link rel="stylesheet" href="style.css?v=12">
+  <script src="app.js?v=23" defer></script>
 </head>
 <body>
 <main class="wrap">
@@ -49,6 +49,13 @@
       </select>
       <p class="hint"><span data-i18n="notSure">Not sure?</span> <a href="english-level.html" data-i18n="detectLevel">Detect your level first</a>.</p>
     </div>
+    <fieldset>
+      <legend data-i18n="fieldStudentStatus">Are you a student or a graduate?</legend>
+      <div class="seg">
+        <label><input type="radio" name="studentStatus" value="Student" required><span data-i18n="studentStatusStudent">Student</span></label>
+        <label><input type="radio" name="studentStatus" value="Graduate"><span data-i18n="studentStatusGraduate">Graduate</span></label>
+      </div>
+    </fieldset>
     <div class="f">
       <label class="l" for="militaryStatus" data-i18n="fieldMilitaryStatus">Military status</label>
       <select id="militaryStatus" name="militaryStatus" required>
