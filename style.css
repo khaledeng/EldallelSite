@@ -332,13 +332,21 @@ html[lang="ar"] .journey-page>h2,html[lang="ar"] .journey-step{font-family:"Noto
 
 /* Home: newcomer card for the journey page */
 .home-journey{margin:0 0 26px}
-.journey-card{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;padding:22px 24px;background:var(--wa);color:var(--on-wa);border-radius:22px 22px 6px 22px;text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
-.journey-card:hover{transform:translateY(-3px);box-shadow:0 14px 32px rgba(18,128,63,.22)}
-.journey-card strong{display:block;font:800 clamp(1.15rem,2.4vw,1.45rem)/1.2 "Bricolage Grotesque",Figtree,system-ui,sans-serif;letter-spacing:-.02em}
-.journey-card small{display:block;margin-top:6px;font-size:.95rem;opacity:.88}
-.journey-card-arrow{font-size:1.2rem;line-height:1}
+.journey-card{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 20px;min-height:88px;padding:20px 22px;background:var(--wa);color:var(--on-wa);border-radius:22px 22px 6px 22px;text-decoration:none;cursor:pointer;box-shadow:0 10px 24px rgba(18,128,63,.2),0 2px 4px rgba(16,32,63,.08);transition:transform .18s ease,box-shadow .18s ease}
+.journey-card:hover{transform:translateY(-3px);box-shadow:0 18px 38px rgba(18,128,63,.3),0 4px 8px rgba(16,32,63,.1)}
+.journey-card:active{transform:translateY(0) scale(.99);box-shadow:0 4px 10px rgba(18,128,63,.22)}
+.journey-card:focus-visible{outline:3px solid var(--brand);outline-offset:4px}
+.journey-card strong{display:block;font:800 clamp(1.25rem,2.6vw,1.6rem)/1.15 "Bricolage Grotesque",Figtree,system-ui,sans-serif;letter-spacing:-.02em}
+.journey-card-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 22px;border-radius:18px 18px 6px 18px;background:var(--surface);color:var(--wa);font:700 1rem Figtree,system-ui,sans-serif;box-shadow:0 6px 16px rgba(6,33,15,.2);transition:transform .18s ease,box-shadow .18s ease}
+.journey-card:hover .journey-card-btn{transform:translateY(-1px);box-shadow:0 10px 24px rgba(6,33,15,.26)}
+.journey-card:active .journey-card-btn{transform:scale(.98);box-shadow:0 4px 10px rgba(6,33,15,.2)}
+.journey-card-arrow{font-size:1.05rem;font-weight:800;line-height:1;transition:transform .18s ease}
+.journey-card-arrow::before{content:"→"}
+html[lang="ar"] .journey-card-arrow::before{content:"←"}
+.journey-card:hover .journey-card-arrow{transform:translateX(3px)}
+html[lang="ar"] .journey-card:hover .journey-card-arrow{transform:translateX(-3px)}
 html[lang="ar"] .journey-card{border-radius:22px 22px 22px 6px}
-html[lang="ar"] .journey-card strong,html[lang="ar"] .journey-card small{font-family:"Noto Sans Arabic",Tahoma,system-ui,sans-serif;letter-spacing:0}
+html[lang="ar"] .journey-card strong,html[lang="ar"] .journey-card-btn{font-family:"Noto Sans Arabic",Tahoma,system-ui,sans-serif;letter-spacing:0}
 
 /* Guide index: four tiles instead of three */
 .tiles.tiles-four{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -347,5 +355,6 @@ html[lang="ar"] .journey-card strong,html[lang="ar"] .journey-card small{font-fa
 @media(max-width:430px){
   .journey-steps{gap:10px;margin-top:22px}
   .journey-step{padding:16px;gap:12px}
-  .journey-card{padding:18px 20px}
+  .journey-card{padding:18px 20px;gap:14px}
+  .journey-card-btn{width:100%;min-height:48px}
 }
